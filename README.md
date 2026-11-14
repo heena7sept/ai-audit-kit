@@ -22,7 +22,7 @@ Each question is asked several times (three by default), because AI answers vary
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-account>/ai-audit-kit
+git clone https://github.com/heena7sept/ai-audit-kit
 cd ai-audit-kit
 pip install -e .
 aiaudit demo

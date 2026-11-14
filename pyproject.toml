@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-audit-kit"
+version = "0.1.0"
+description = "Open, self-hosted security checks for the AI assistants that small organizations use"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["pyyaml>=6", "requests>=2.28"]
+
+[project.optional-dependencies]
+local = ["transformers>=4.40", "torch"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+aiaudit = "aiaudit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["aiaudit*"]
+
+[tool.setuptools.package-data]
+aiaudit = ["packs/*.yaml", "templates/*.yaml"]

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+audit-results/
+audit-demo/
+# Keep real audit output out of the repository. Only the example audits are committed.
+**/runs.jsonl
